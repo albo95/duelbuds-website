@@ -40,7 +40,7 @@
   <div class="article-hero band-dark">
     <div class="narrow">
       <h1>Privacy Policy</h1>
-      <p class="muted">Last updated: December 1, 2026</p>
+      <p class="muted">Last updated: December 14, 2026</p>
     </div>
   </div>
   <article class="article legal">
@@ -52,25 +52,37 @@
 
       <h2>What we collect and why</h2>
       <h3>App usage analytics (Google Analytics for Firebase)</h3>
-      <p>We use Google Analytics for Firebase to understand how the app is used, for example which screens are opened and which features are used, so we can fix problems and improve DuelBuds. Firebase collects usage events together with technical information such as device model, operating system version, app version, an app instance identifier and approximate location derived from the IP address. We do not use these data to identify you personally. Legal basis: our legitimate interest in improving the app, or your consent where the law requires it. Google's own handling of this data is described in <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a>.</p>
+      <p>We use Google Analytics for Firebase to understand how the app is used, for example which screens are opened and which features are used, so we can fix problems and improve DuelBuds. Firebase collects usage events together with technical information such as device model, operating system version, app version, an app instance identifier and approximate location derived from the IP address. We do not use these data to identify you personally. DuelBuds does not track you: it does not use the advertising identifier (IDFA), advertising features are turned off, and no data is shared with advertising networks. Legal basis: our legitimate interest in improving the app, or your consent where the law requires it. Google's own handling of this data is described in <a href="https://policies.google.com/privacy" rel="noopener">Google's Privacy Policy</a> and the <a href="https://firebase.google.com/support/privacy" rel="noopener">Firebase privacy information</a>.</p>
 
-      <h3>Subscriptions (RevenueCat)</h3>
-      <p>DuelBuds Pro subscriptions are managed with RevenueCat. RevenueCat receives an anonymous app user identifier and the details of your purchases and subscription status (product, dates, renewal and trial state, store country) so the app knows whether Pro is active on your devices. Legal basis: performance of the contract you enter when you subscribe. See <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's Privacy Policy</a>.</p>
+      <h3>Purchases (RevenueCat)</h3>
+      <p>DuelBuds Pro subscriptions and the extra AI judge questions are managed with RevenueCat. RevenueCat receives an app user identifier (an anonymous one, or your DuelBuds account identifier once you sign in, so purchases follow you across devices) and the details of your purchases (product, dates, renewal and trial state, store country), so the app knows what you have bought. Legal basis: performance of the contract you enter when you buy. See <a href="https://www.revenuecat.com/privacy" rel="noopener">RevenueCat's Privacy Policy</a>.</p>
 
-      <h3>Purchases and payments (Apple App Store)</h3>
+      <h3>Payments (Apple App Store)</h3>
       <p>All payments are handled by Apple through the App Store. We never see or store your payment card details. Apple's handling of your data is described in <a href="https://www.apple.com/legal/privacy/" rel="noopener">Apple's Privacy Policy</a>.</p>
 
-      <h3>Your duels, decks, profile and friends</h3>
-      <p>The app stores the data you create, such as duels, Life Point logs, decks and decklists, stats and tournaments, so it can show them to you. Decks, matches and history are synced through your iCloud account, which is operated by Apple. If you create an online profile with Sign in with Apple, the profile details you choose (such as name, color and avatar) and the duels and tournaments you share with friends or tournament players are used to provide those features, for example saving a duel in both players' histories or showing each player their table. Legal basis: performance of the service you asked for.</p>
+      <h3>Your duels, decks and stats</h3>
+      <p>The app stores the data you create, such as duels, Life Point logs, decks and decklists, stats and tournaments, on your device so it can show them to you. Decks, matches and history are synced through your iCloud account, which is operated by Apple; we have no access to it. Legal basis: performance of the service you asked for.</p>
+
+      <h3>Online profile, friends and tournaments</h3>
+      <p>Friends and online tournaments need an online profile, created with Sign in with Apple. We receive only a private identifier from Apple: we do not ask for your name or email address. Your profile (the name, color and avatar you choose), your friends, and the duels, tournaments, decklists and judge calls you share with other players are stored on our servers, hosted by Supabase, so we can provide those features, for example saving a duel in both players' histories or showing each player their table. Legal basis: performance of the service you asked for. See <a href="https://supabase.com/privacy" rel="noopener">Supabase's Privacy Policy</a>.</p>
+
+      <h3>Notifications</h3>
+      <p>If you allow notifications, the app registers your device with Apple's push notification service and stores the resulting device token on our servers, only to tell you about your tournaments (for example a new round or your table). You can turn notifications off at any time in the iOS Settings app.</p>
 
       <h3>AI judge questions</h3>
-      <p>When you ask the AI judge a question, the text of the question, the cards it mentions and the format you selected are sent to Anthropic, which processes them with its Claude AI model to write the answer. Anthropic uses this data only to produce the answer and does not use it to train its models. See <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Anthropic's Privacy Policy</a>. Please do not include personal information in your questions.</p>
+      <p>The AI judge asks for your consent before your first question. When you ask a question, its text, the cards it mentions and the format you selected are sent through our servers to OpenAI, or to Anthropic if OpenAI is unavailable, which process them with their AI models to write the answer. They use this data only to produce the answer and do not use it to train their models. See <a href="https://openai.com/policies/privacy-policy" rel="noopener">OpenAI's Privacy Policy</a> and <a href="https://www.anthropic.com/legal/privacy" rel="noopener">Anthropic's Privacy Policy</a>. We do not store the text of your questions on our servers: we keep only a record that a question was asked (date, model, cost and an anonymous fingerprint of the question, from which the text cannot be read back), to count your free, Pro and extra questions. Your conversations are saved only on your device. Please do not include personal information in your questions.</p>
+
+      <h3>Card information (YGOPRODeck)</h3>
+      <p>Card names, texts, rulings and images are loaded from the public YGOPRODeck service. As with any website, YGOPRODeck receives your device's IP address when the app requests this information. We do not send it any information about you.</p>
 
       <h3>Camera</h3>
-      <p>If you scan cards to import a decklist, the app uses the camera only for that purpose, and only after you grant permission in iOS.</p>
+      <p>The app uses the camera only to scan a friend's or a tournament's QR code and to scan the cards of a deck, and only after you grant permission in iOS. Images are processed on your device and are not stored or sent to us.</p>
 
       <h2>How long we keep data</h2>
-      <p>We keep data only as long as needed for the purposes above. Data stored in iCloud stays under your control and is removed when you delete it from your iCloud account. Analytics and subscription data are kept according to the retention settings and policies of Google and RevenueCat. You can ask us to delete the data linked to your profile at any time.</p>
+      <p>We keep data only as long as needed for the purposes above. Data stored on your device and in iCloud stays under your control and is removed when you delete it. Analytics and purchase data are kept according to the retention settings and policies of Google and RevenueCat.</p>
+
+      <h2>Deleting your data</h2>
+      <p>You can delete your online data at any time in the app: Settings → Online Profile → Delete Online Data. This removes your profile, friendships and shared duels from our servers; your history stays on your device. You can also ask us by email to delete the data linked to your profile.</p>
 
       <h2>Your rights (GDPR)</h2>
       <p>If you are in the European Economic Area, the United Kingdom or Switzerland, you have the right to access your data, have it corrected or deleted, restrict or object to its processing, receive it in a portable format, and withdraw consent at any time without affecting earlier processing. To exercise these rights, email <a href="mailto:albosapps@gmail.com">albosapps@gmail.com</a>. You can also lodge a complaint with your local data protection authority.</p>
