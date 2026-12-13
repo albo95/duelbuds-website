@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuelBuds — 듀얼 라이프 카운터 &amp; 대진표 앱</title>
+<meta name="description" content="실물 카드 듀얼을 위한 라이프 카운터. 제스처 한 번으로 LP 계산, 경기 기록지 같은 기록, 출처를 밝히는 AI 심판, 덱별 승률, 자동 대진표.">
+<link rel="canonical" href="https://duelbuds.app/ko/">
+<link rel="alternate" hreflang="en-US" href="https://duelbuds.app/">
+<link rel="alternate" hreflang="es-ES" href="https://duelbuds.app/es-ES/">
+<link rel="alternate" hreflang="ja" href="https://duelbuds.app/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://duelbuds.app/zh-Hans/">
+<link rel="alternate" hreflang="ko" href="https://duelbuds.app/ko/">
+<link rel="alternate" hreflang="de-DE" href="https://duelbuds.app/de-DE/">
+<link rel="alternate" hreflang="pt-BR" href="https://duelbuds.app/pt-BR/">
+<link rel="alternate" hreflang="it" href="https://duelbuds.app/it/">
+<link rel="alternate" hreflang="fr-FR" href="https://duelbuds.app/fr-FR/">
+<link rel="alternate" hreflang="zh-Hant" href="https://duelbuds.app/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://duelbuds.app/">
+<meta name="apple-itunes-app" content="app-id=6830240584">
+<meta name="theme-color" content="#0E0B12">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DuelBuds">
+<meta property="og:title" content="DuelBuds — 듀얼 라이프 카운터 &amp; 대진표 앱">
+<meta property="og:description" content="탭 한 번으로 라이프 포인트 계산, AI 심판이 포맷별 공식 판정에 답하고, 대회는 대진표, 타이머, 순위표까지 앱으로 관리하세요.">
+<meta property="og:url" content="https://duelbuds.app/ko/">
+<meta property="og:image" content="https://duelbuds.app/assets/screenshots/ko/1.png">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DuelBuds — 듀얼 라이프 카운터 &amp; 대진표 앱">
+<meta name="twitter:description" content="탭 한 번으로 라이프 포인트 계산, AI 심판이 포맷별 공식 판정에 답하고, 대회는 대진표, 타이머, 순위표까지 앱으로 관리하세요.">
+<meta name="twitter:image" content="https://duelbuds.app/assets/screenshots/ko/1.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DuelBuds: 카운터 & 대진표",
+  "alternateName": "DuelBuds",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "실물 카드로 즐기는 듀얼을 위한 라이프 카운터. 공식 판정을 출처와 함께 알려 주는 AI 심판, 덱별 통계, 스위스 라운드·리그전·싱글 엘리미네이션 대회 운영.",
+  "url": "https://apps.apple.com/app/id6830240584",
+  "downloadUrl": "https://apps.apple.com/app/id6830240584",
+  "image": "../assets/icon.png",
+  "screenshot": "../assets/screenshots/ko/1.png",
+  "inLanguage": "ko",
+  "author": { "@type": "Organization", "name": "AlbosApps", "email": "albosapps@gmail.com" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "iPhone에서 쓸 수 있는 카드게임 라이프 카운터가 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "있습니다. DuelBuds는 실물 카드 듀얼을 위해 만든 라이프 카운터입니다. LP 위에서 드래그하거나 −1000 같은 빠른 버튼을 누르면 되고, 모든 변화가 기록에 남아 실행 취소와 다시 실행도 됩니다. iPhone용으로 곧 App Store에 출시됩니다." } },
+    { "@type": "Question", "name": "스위스 라운드 대회의 대진을 자동으로 짤 수 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "네. 스위스 라운드, 리그전, 싱글 엘리미네이션 중에서 고르면 대전 매칭, 추가 시간이 있는 라운드 타이머, 순위표를 앱이 관리합니다. 참가자는 QR 코드로 등록하고 자기 테이블을 휴대폰에서 확인합니다." } },
+    { "@type": "Question", "name": "AI 심판은 룰 질문에 어떻게 답하나요?", "acceptedAnswer": { "@type": "Answer", "text": "테이블에서 묻듯이 질문을 입력하세요. AI 심판이 선택한 포맷의 공식 판정을 찾아 결론과 출처 링크를 보여 줍니다. 대회에서는 현장 심판이 최종 판단을 내립니다." } },
+    { "@type": "Question", "name": "덱별 승률은 어떻게 기록하나요?", "acceptedAnswer": { "@type": "Answer", "text": "듀얼을 설정할 때 내 덱과 상대를 고르면 결과가 자동으로 통계에 들어갑니다. 덱별, 덱 버전별, 상대별 승률을 볼 수 있습니다." } },
+    { "@type": "Question", "name": "선공을 정할 동전 던지기와 주사위가 있나요?", "acceptedAnswer": { "@type": "Answer", "text": "있습니다. 듀얼 화면에서 동전 던지기와 3D 주사위를 탭 한 번으로 쓸 수 있고, 바로 옆에 타이머도 있습니다." } },
+    { "@type": "Question", "name": "DuelBuds는 무료인가요?", "acceptedAnswer": { "@type": "Answer", "text": "기록이 남는 카운터, 대회 참가, 기본 통계, 카드 판정은 언제나 무료입니다. 무료 플랜에는 AI 심판 질문 3회, 덱 최대 5개, 대회 주최 2회도 포함됩니다. DuelBuds Pro(3일 무료 체험이 있는 연간 플랜 또는 주간 플랜)는 더 많은 AI 심판 질문, 무제한 덱과 주최 대회, 상세 통계를 제공합니다." } }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="../assets/icon.png" alt="DuelBuds 앱 아이콘" width="34" height="34">DuelBuds</a>
+    <nav class="site-nav" aria-label="주요 메뉴">
+      <a class="opt" href="#features">기능</a>
+      <a class="opt" href="#how">사용 방법</a>
+      <a href="#guides">가이드</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero band-dark" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <div class="app-id">
+          <img src="../assets/icon.png" alt="DuelBuds 앱 아이콘" width="72" height="72">
+          <div><strong>DuelBuds</strong><span>듀얼 TCG 점수판 · 라이프</span></div>
+        </div>
+        <h1 id="hero-title">듀얼의 흐름을 끊지 않는 <span class="hl">라이프 카운터</span></h1>
+        <p class="lead">제스처 한 번으로 데미지 반영, 경기 기록지처럼 남는 기록. 체인이 꼬이면 AI 심판이 공식 판정을 출처와 함께 알려 줍니다. 듀얼이 끝나면 결과는 이미 통계에 들어가 있습니다.</p>
+        <div class="cta-row">
+          <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>출시 예정</small><b>App Store</b></span></span>
+          <span class="pill">iPhone · 무료로 시작</span>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="../assets/screenshots/ko/1.png" alt="DuelBuds 라이프 카운터 듀얼 화면: 두 플레이어의 LP, 빠른 데미지 버튼, 모든 증감 기록" width="1320" height="2868" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">DuelBuds 받기</p>
+          <h2 id="download-title">이제 종이에 LP를 적지 마세요</h2>
+          <p class="muted">DuelBuds iPhone 버전이 곧 출시됩니다. 기록이 남는 카운터, 카드 판정, 대회 참가는 처음부터 무료입니다.</p>
+          <div class="cta-row">
+            <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>출시 예정</small><b>App Store</b></span></span>
+          </div>
+        </div>
+        <ul class="reasons">
+          <li><strong>계산 대신 필드에 집중.</strong> LP를 길게 누르고 드래그하세요. 위아래는 천 단위, 좌우는 백 단위.</li>
+          <li><strong>잘못 눌러도 괜찮아요.</strong> 모든 증감을 실행 취소·다시 실행할 수 있고, 기록은 상대에게 그대로 보여 줄 수 있어요.</li>
+          <li><strong>판정 때문에 다투지 않기.</strong> AI 심판이 포맷별 체인과 상호작용에 답하고 출처를 보여 줍니다.</li>
+          <li><strong>이기는 덱 찾기.</strong> 덱별, 버전별, 상대별 승률이 자동으로 쌓입니다.</li>
+          <li><strong>매장 대회도 휴대폰으로.</strong> 대전 매칭, 라운드 타이머, 순위표. 참가 등록은 QR 코드로.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">움직이는 미리보기</p>
+        <h2 id="features-title">앱에서 직접 녹화한 기능별 영상</h2>
+        <p class="muted">iPhone에서 실제로 녹화한 DuelBuds 화면이에요. 영상마다 옆에 해당 기능 설명이 있어요. 영상을 탭하면 일시정지돼요.</p>
+      </div>
+      <ul class="feature-list">
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/lifecounter-ko-c01f68.mp4" poster="../assets/screenshots/ko/4.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="듀얼 화면 녹화: 한 번 탭하면 LP 1000 감소, 드래그로 세밀하게 조정, 계산기로 원하는 값 입력"></video></div>
+          <div class="feature-text"><h3>계산기가 있는 라이프 카운터</h3><p>한 번 탭하면 LP가 1000 줄어요. 정확한 값은 LP 위에서 드래그하거나 키패드를 열어 입력하세요. 15를 입력하면 1500이 돼요. 숫자는 듀얼 디스크처럼 줄어들고, 진동과 효과음도 있어요.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/duellog-ko-6c4840.mp4" poster="../assets/screenshots/ko/1.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="듀얼 기록 녹화: LP 증감이 순서대로 쌓이고 실행 취소와 다시 실행 가능"></video></div>
+          <div class="feature-text"><h3>대전 기록지 같은 히스토리</h3><p>LP가 바뀔 때마다 순서대로 기록돼요. 잘못 눌렀다면 실행 취소, 결국 맞았다면 다시 실행. 듀얼 중에 열어서 상대에게 보여 줄 수 있고, 매치와 함께 저장돼요.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/aijudge-ko-460f53.mp4" poster="../assets/screenshots/ko/3.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="AI 심판 녹화: 슬래시로 카드를 넣어 질문하고 판정과 출처가 표시됨"></video></div>
+          <div class="feature-text"><h3>출처를 밝히는 AI 저지</h3><p>테이블에서 묻듯이 질문하고, 카드는 “/”를 입력해 불러오세요. 선택한 포맷의 공식 판정을 바탕으로 결론과 참고한 출처를 보여 줘요. 이전 대화도 남아 있어요. 무료 플랜은 질문 3개까지예요.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/stats-ko-9a885c.mp4" poster="../assets/screenshots/ko/2.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="통계 녹화: 덱별, 버전별, 상대별, 선공과 후공별 승률"></video></div>
+          <div class="feature-text"><h3>저절로 쌓이는 승률과 전적</h3><p>덱별, 덱 버전별, 상대별 승률은 물론 선공과 후공일 때의 승률도 볼 수 있어요. 듀얼 중 LP가 어떻게 움직였는지도 나와요. 모두 플레이한 듀얼에서 자동으로 계산되니 따로 적을 필요가 없어요.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/decks-ko-b33e30.mp4" poster="../assets/screenshots/ko/6.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="덱 갤러리 녹화: 대표 카드 일러스트, 속성, 포맷, 버전별 통계"></video></div>
+          <div class="feature-text"><h3>대표 카드와 버전으로 하는 덱 관리</h3><p>덱마다 대표 카드 일러스트와 속성, 포맷이 보여요. 덱 리스트를 바꾸면 새 버전으로 저장하고 버전별 전적을 비교하세요. 덱 리스트는 클립보드, ydke 링크, .ydk 파일, 카메라 스캔으로 가져올 수 있어요.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/friends-ko-9c7cea.mp4" poster="../assets/screenshots/ko/7.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="친구 화면 녹화: QR 코드로 친구를 추가하고 함께한 듀얼 기록을 확인"></video></div>
+          <div class="feature-text"><h3>QR로 친구 추가, 기록은 함께</h3><p>Apple로 로그인하면 온라인 프로필이 생겨요. 친구는 QR 코드나 링크로 추가하고, 둘 중 한 명만 듀얼을 기록해도 두 사람 모두의 기록에 남아요.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><img src="../assets/screenshots/ko/5.png" alt="토요일 매장 대회 2/3 라운드, 30:57 라운드 타이머와 테이블별 대진" width="1320" height="2868" loading="lazy"></div>
+          <div class="feature-text"><h3>대진표와 라운드 타이머가 있는 토너먼트</h3><p>스위스, 리그, 싱글 엘리미네이션을 지원해요. DuelBuds가 대진을 짜고, 추가 시간이 있는 라운드 타이머를 돌리고, 순위를 관리해요. 참가자는 QR로 등록하고 자기 휴대폰에서 테이블을 확인해요. 실시간 현황도 지원해요.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><img src="../assets/screenshots/ko/8.png" alt="기능 목록: 라이프 카운터, AI 심판, 대진표, 듀얼 전적, 코인과 3D 주사위, 라운드 타이머, 덱 리스트 스캔, iCloud 동기화" width="1320" height="2868" loading="lazy"></div>
+          <div class="feature-text"><h3>동전 던지기와 3D 주사위</h3><p>선공은 테이블에서 바로 정하세요. 동전과 3D 주사위는 듀얼 화면의 타이머 옆에 있어서 한 번만 탭하면 돼요.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">사용 방법</p>
+        <h2 id="how-title">셔플부터 통계까지 4단계</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>1분 설정</h3><p>이름, 색상, 카드 아바타, 즐기는 포맷, 첫 덱을 고르세요. 30초 튜토리얼이 제스처를 알려 줍니다.</p></li>
+        <li><h3>듀얼 시작</h3><p>계정 없이 게스트끼리 빠른 듀얼, 또는 상대·덱·포맷·Best of·시작 LP를 골라 시작. 재대전은 탭 한 번.</p></li>
+        <li><h3>듀얼하며 계산</h3><p>드래그, 빠른 버튼, 키패드. 동전, 3D 주사위, 타이머, AI 심판이 같은 화면에 있어요.</p></li>
+        <li><h3>통계 확인</h3><p>결과는 자동으로 통계에. 친구와 했다면 두 사람 기록에 모두 저장되고 iCloud에 동기화됩니다.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guides" class="alt" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">가이드</p>
+        <h2 id="guides-title">듀얼리스트와 대회 주최자를 위한 가이드</h2>
+        <p class="muted">가이드는 현재 영어로만 제공됩니다.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="../guides/how-to-keep-track-of-life-points-in-yugioh.html" hreflang="en-US"><h3>라이프 포인트 기록하는 법</h3><p>종이, 계산기, 앱 비교와 LP 다툼을 막는 습관.</p><span class="more">읽기 (영어)</span></a>
+        <a class="card" href="../guides/how-to-track-your-yugioh-deck-win-rate.html" hreflang="en-US"><h3>덱 승률 기록하는 법</h3><p>무엇을 적을지, 몇 판이 필요한지, 버전 비교 방법.</p><span class="more">읽기 (영어)</span></a>
+        <a class="card" href="../guides/how-to-run-a-yugioh-tournament-with-friends.html" hreflang="en-US"><h3>친구들과 대회 여는 법</h3><p>방식, 라운드, 타이머, 동점 처리.</p><span class="more">읽기 (영어)</span></a>
+        <a class="card" href="../guides/how-many-rounds-in-a-swiss-tournament.html" hreflang="en-US"><h3>스위스 라운드는 몇 라운드?</h3><p>인원별 라운드 수, 부전승, 본선 컷.</p><span class="more">읽기 (영어)</span></a>
+        <a class="card" href="../guides/who-goes-first-in-yugioh.html" hreflang="en-US"><h3>선공은 누가 정할까?</h3><p>1경기와 2·3경기에 대한 룰북의 규정.</p><span class="more">읽기 (영어)</span></a>
+        <a class="card" href="../guides/how-to-check-yugioh-card-rulings.html" hreflang="en-US"><h3>카드 판정 확인하는 법</h3><p>공식 판정을 찾는 곳과 빠르게 해결하는 방법.</p><span class="more">읽기 (영어)</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="narrow">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">듀얼리스트들이 자주 묻는 질문</h2>
+      </div>
+      <div class="faq">
+        <details><summary><h3>iPhone에서 쓸 수 있는 카드게임 라이프 카운터가 있나요?</h3></summary><div class="answer"><p>있습니다. DuelBuds는 실물 카드 듀얼을 위해 만든 라이프 카운터입니다. LP 위에서 드래그하거나 −1000 같은 빠른 버튼을 누르면 되고, 모든 변화가 기록에 남아 실행 취소와 다시 실행도 됩니다. iPhone용으로 곧 App Store에 출시됩니다. <a href="../guides/how-to-keep-track-of-life-points-in-yugioh.html" hreflang="en-US">더 알아보기 (영어)</a></p></div></details>
+        <details><summary><h3>스위스 라운드 대회의 대진을 자동으로 짤 수 있나요?</h3></summary><div class="answer"><p>네. 스위스 라운드, 리그전, 싱글 엘리미네이션 중에서 고르면 대전 매칭, 추가 시간이 있는 라운드 타이머, 순위표를 앱이 관리합니다. 참가자는 QR 코드로 등록하고 자기 테이블을 휴대폰에서 확인합니다. <a href="../guides/how-many-rounds-in-a-swiss-tournament.html" hreflang="en-US">더 알아보기 (영어)</a></p></div></details>
+        <details><summary><h3>AI 심판은 룰 질문에 어떻게 답하나요?</h3></summary><div class="answer"><p>테이블에서 묻듯이 질문을 입력하세요. AI 심판이 선택한 포맷의 공식 판정을 찾아 결론과 출처 링크를 보여 줍니다. 대회에서는 현장 심판이 최종 판단을 내립니다. <a href="../guides/how-to-check-yugioh-card-rulings.html" hreflang="en-US">더 알아보기 (영어)</a></p></div></details>
+        <details><summary><h3>덱별 승률은 어떻게 기록하나요?</h3></summary><div class="answer"><p>듀얼을 설정할 때 내 덱과 상대를 고르면 결과가 자동으로 통계에 들어갑니다. 덱별, 덱 버전별, 상대별 승률을 볼 수 있습니다. <a href="../guides/how-to-track-your-yugioh-deck-win-rate.html" hreflang="en-US">더 알아보기 (영어)</a></p></div></details>
+        <details><summary><h3>선공을 정할 동전 던지기와 주사위가 있나요?</h3></summary><div class="answer"><p>있습니다. 듀얼 화면에서 동전 던지기와 3D 주사위를 탭 한 번으로 쓸 수 있고, 바로 옆에 타이머도 있습니다. <a href="../guides/who-goes-first-in-yugioh.html" hreflang="en-US">더 알아보기 (영어)</a></p></div></details>
+        <details><summary><h3>DuelBuds는 무료인가요?</h3></summary><div class="answer"><p>기록이 남는 카운터, 대회 참가, 기본 통계, 카드 판정은 언제나 무료입니다. 무료 플랜에는 AI 심판 질문 3회, 덱 최대 5개, 대회 주최 2회도 포함됩니다. DuelBuds Pro(3일 무료 체험이 있는 연간 플랜 또는 주간 플랜)는 더 많은 AI 심판 질문, 무제한 덱과 주최 대회, 상세 통계를 제공합니다. 자세한 내용은 <a href="../terms.html#subscriptions" hreflang="en-US">이용 약관</a>을 확인하세요. <a href="../guides/how-to-run-a-yugioh-tournament-with-friends.html" hreflang="en-US">더 알아보기 (영어)</a></p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta band-dark" aria-labelledby="final-title">
+    <div class="narrow">
+      <img class="icon" src="../assets/icon.png" alt="DuelBuds 앱 아이콘" width="96" height="96" loading="lazy">
+      <h2 id="final-title">다음 듀얼엔 더 좋은 카운터를</h2>
+      <p class="muted">계산, 판정, 통계, 대회. 테이블에 필요한 모든 것을 앱 하나로.</p>
+      <div class="cta-row">
+        <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>출시 예정</small><b>App Store</b></span></span>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/icon.png" alt="DuelBuds 앱 아이콘" width="34" height="34" loading="lazy">DuelBuds</a>
+        <p style="margin-top:.8rem">실물 카드 듀얼을 위한 라이프 카운터, AI 심판, 통계, 대회 운영.</p>
+      </div>
+      <div>
+        <h2>링크</h2>
+        <ul>
+          <li><a href="#guides">가이드</a></li>
+          <li><a href="../support.html" hreflang="en-US">지원 (영어)</a></li>
+          <li><a href="../privacy.html" hreflang="en-US">개인정보 처리방침 (영어)</a></li>
+          <li><a href="../terms.html" hreflang="en-US">이용 약관 (영어)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>언어</h2>
+        <ul class="langs">
+          <li><a href="../index.html" hreflang="en-US" lang="en-US">English</a></li>
+          <li><a href="../es-ES/index.html" hreflang="es-ES" lang="es-ES">Español</a></li>
+          <li><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="../zh-Hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+          <li><a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+          <li><a href="index.html" hreflang="ko" lang="ko" aria-current="page">한국어</a></li>
+          <li><a href="../de-DE/index.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li>
+          <li><a href="../pt-BR/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../it/index.html" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="../fr-FR/index.html" hreflang="fr-FR" lang="fr-FR">Français</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal-line">© 2026 AlbosApps. DuelBuds는 듀얼리스트가 만든 비공식 앱이며 어떤 카드 게임 발행사와도 제휴하거나 승인받지 않았습니다. Apple, Apple 로고, iPhone, App Store는 Apple Inc.의 상표입니다.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.feature-media video').forEach(function (v) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; return; }
+  v.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
+});
+</script>
+</body>
+</html>

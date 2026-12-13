@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuelBuds — ライフカウンター＆トーナメント表アプリ</title>
+<meta name="description" content="実物のカードで遊ぶデュエルのライフカウンター。ジェスチャーでライフ計算、履歴、出典つきAIジャッジ、デッキ別の勝敗記録、組み合わせ自動のトーナメント表。">
+<link rel="canonical" href="https://duelbuds.app/ja/">
+<link rel="alternate" hreflang="en-US" href="https://duelbuds.app/">
+<link rel="alternate" hreflang="es-ES" href="https://duelbuds.app/es-ES/">
+<link rel="alternate" hreflang="ja" href="https://duelbuds.app/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://duelbuds.app/zh-Hans/">
+<link rel="alternate" hreflang="ko" href="https://duelbuds.app/ko/">
+<link rel="alternate" hreflang="de-DE" href="https://duelbuds.app/de-DE/">
+<link rel="alternate" hreflang="pt-BR" href="https://duelbuds.app/pt-BR/">
+<link rel="alternate" hreflang="it" href="https://duelbuds.app/it/">
+<link rel="alternate" hreflang="fr-FR" href="https://duelbuds.app/fr-FR/">
+<link rel="alternate" hreflang="zh-Hant" href="https://duelbuds.app/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://duelbuds.app/">
+<meta name="apple-itunes-app" content="app-id=6830240584">
+<meta name="theme-color" content="#0E0B12">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DuelBuds">
+<meta property="og:title" content="DuelBuds — ライフカウンター＆トーナメント表アプリ">
+<meta property="og:description" content="ライフ計算はタップひとつ。AIジャッジがフォーマットの裁定に回答し、大会は組み合わせ・タイマー・順位表までアプリで管理できます。">
+<meta property="og:url" content="https://duelbuds.app/ja/">
+<meta property="og:image" content="https://duelbuds.app/assets/screenshots/ja/1.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DuelBuds — ライフカウンター＆トーナメント表アプリ">
+<meta name="twitter:description" content="ライフ計算はタップひとつ。AIジャッジがフォーマットの裁定に回答し、大会は組み合わせ・タイマー・順位表までアプリで管理できます。">
+<meta name="twitter:image" content="https://duelbuds.app/assets/screenshots/ja/1.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DuelBuds: ライフカウンター&トーナメント",
+  "alternateName": "DuelBuds",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "実物のカードで楽しむデュエルのためのライフカウンター。公式裁定を出典つきで答えるAIジャッジ、デッキ別の勝敗記録、スイスドロー・リーグ戦・トーナメントの大会運営。",
+  "url": "https://apps.apple.com/app/id6830240584",
+  "downloadUrl": "https://apps.apple.com/app/id6830240584",
+  "image": "../assets/icon.png",
+  "screenshot": "../assets/screenshots/ja/1.png",
+  "inLanguage": "ja",
+  "author": { "@type": "Organization", "name": "AlbosApps", "email": "albosapps@gmail.com" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "JPY" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "iPhoneで使えるカードゲーム用のライフカウンターはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "あります。DuelBudsは実物のカードで遊ぶデュエルのためのライフカウンターです。ライフをドラッグするか、−1000などのクイックボタンをタップするだけ。増減はすべて履歴に残り、取り消しとやり直しもできます。iPhone向けにまもなくApp Storeで公開予定です。" } },
+    { "@type": "Question", "name": "スイスドローの大会で組み合わせを作れますか？", "acceptedAnswer": { "@type": "Answer", "text": "作れます。スイスドロー、リーグ戦、トーナメント（シングルエリミネーション）から選ぶと、組み合わせ、延長つきラウンドタイマー、順位表をアプリが管理します。参加者はQRコードでエントリーし、自分の卓をスマホで確認できます。" } },
+    { "@type": "Question", "name": "AIジャッジはルールの疑問にどう答えますか？", "acceptedAnswer": { "@type": "Answer", "text": "テーブルで聞くのと同じように質問を入力します。AIジャッジは選んだフォーマットの公式裁定を調べ、結論と出典へのリンクを表示します。大会では最終判断は大会のジャッジが行います。" } },
+    { "@type": "Question", "name": "デッキごとの勝率はどうやって記録しますか？", "acceptedAnswer": { "@type": "Answer", "text": "デュエルの設定で自分のデッキと相手を選ぶだけで、結果が自動で戦績に入ります。デッキ別、バージョン別、対戦相手別の勝率を確認できます。" } },
+    { "@type": "Question", "name": "先攻・後攻を決めるコイントスやサイコロはありますか？", "acceptedAnswer": { "@type": "Answer", "text": "あります。デュエル画面からコイントスと3Dサイコロをワンタップで使えます。タイマーもすぐ隣にあります。" } },
+    { "@type": "Question", "name": "DuelBudsは無料ですか？", "acceptedAnswer": { "@type": "Answer", "text": "履歴つきのライフカウンター、大会への参加、基本の戦績、カードの裁定はずっと無料です。無料プランにはAIジャッジへの質問3回、デッキ5個まで、主催大会2回も含まれます。DuelBuds Pro（3日間の無料トライアルつき年額プラン、または週額プラン）ではAIジャッジへの質問が増え、デッキと主催大会が無制限になり、詳しい戦績も使えます。" } }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="../assets/icon.png" alt="DuelBudsのアプリアイコン" width="34" height="34">DuelBuds</a>
+    <nav class="site-nav" aria-label="メイン">
+      <a class="opt" href="#features">機能</a>
+      <a class="opt" href="#how">使い方</a>
+      <a href="#guides">ガイド</a>
+      <a href="#faq">よくある質問</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero band-dark" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <div class="app-id">
+          <img src="../assets/icon.png" alt="DuelBudsのアプリアイコン" width="72" height="72">
+          <div><strong>DuelBuds</strong><span>対戦表・勝敗記録・AIジャッジ</span></div>
+        </div>
+        <h1 id="hero-title">デュエルのテンポを止めない<span class="hl">ライフカウンター</span></h1>
+        <p class="lead">ワンジェスチャーでダメージを反映。履歴は対戦記録シートのように残り、チェーンで迷ったらAIジャッジが公式裁定を出典つきで答えます。デュエルが終われば、結果はもう戦績に入っています。</p>
+        <div class="cta-row">
+          <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>まもなく公開</small><b>App Store</b></span></span>
+          <span class="pill">iPhone・無料で始められます</span>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="../assets/screenshots/ja/1.png" alt="DuelBudsのライフカウンター。ハルト5200、ミサキ2300、クイックボタンとライフ増減の履歴" width="1320" height="2868" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">DuelBudsを手に入れる</p>
+          <h2 id="download-title">紙のライフメモはもういらない</h2>
+          <p class="muted">DuelBudsはiPhone向けにまもなく公開。履歴つきカウンター、カードの裁定、大会への参加は最初から無料です。</p>
+          <div class="cta-row">
+            <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>まもなく公開</small><b>App Store</b></span></span>
+          </div>
+        </div>
+        <ul class="reasons">
+          <li><strong>計算より盤面に集中。</strong>ライフを長押ししてドラッグ。上下で1000単位、左右で100単位。</li>
+          <li><strong>押し間違えても大丈夫。</strong>すべての増減を取り消し・やり直し。履歴は相手にもそのまま見せられます。</li>
+          <li><strong>裁定でもめない。</strong>AIジャッジがフォーマットごとのチェーンや処理に答え、出典も表示。</li>
+          <li><strong>勝てる構築がわかる。</strong>デッキ別・バージョン別・相手別の勝率を自動で記録。</li>
+          <li><strong>ショップ大会もスマホで。</strong>組み合わせ、ラウンドタイマー、順位表。エントリーはQRコードで。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">動きで見る</p>
+        <h2 id="features-title">アプリで撮った機能ごとの動画</h2>
+        <p class="muted">iPhoneで実際に録画したDuelBudsの画面です。それぞれの動画の横に、その機能の説明があります。動画をタップすると一時停止できます。</p>
+      </div>
+      <ul class="feature-list">
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/lifecounter-ja-9be940.mp4" poster="../assets/screenshots/ja/6.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="デュエル画面の録画。タップで1000ライフ減らし、ドラッグで細かく調整し、テンキーで好きな数値を入力"></video></div>
+          <div class="feature-text"><h3>ライフ計算もできるライフカウンター</h3><p>1回のタップで1000ポイント減ります。細かい数値はライフの上でドラッグするか、テンキーで入力。15と打てば1500になります。数字はデュエルディスクのように減っていき、振動と効果音もつきます。</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/duellog-ja-403ff2.mp4" poster="../assets/screenshots/ja/3.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="デュエル履歴の録画。ライフの増減が順番に並び、元に戻す・やり直しができる"></video></div>
+          <div class="feature-text"><h3>スコアシートのような履歴</h3><p>ライフの増減はすべて順番に記録されます。押し間違えたら元に戻し、やっぱり合っていたらやり直し。デュエル中に開いて相手に見せられ、マッチと一緒に保存されます。</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/aijudge-ja-4cdec2.mp4" poster="../assets/screenshots/ja/5.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="AIジャッジの録画。「/」でカードを指定して質問し、結論と出典が表示される"></video></div>
+          <div class="feature-text"><h3>出典を示すAIジャッジ</h3><p>対戦中に聞くのと同じ言葉で質問し、カードは「/」で呼び出せます。選んだフォーマットの公式裁定をもとに、結論と参照した出典を表示。過去のチャットも残ります。無料プランでは3回まで質問できます。</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/stats-ja-7ce550.mp4" poster="../assets/screenshots/ja/4.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="統計の録画。デッキ別・バージョン別・相手別、先攻後攻別の勝率"></video></div>
+          <div class="feature-text"><h3>自動でたまる勝敗記録</h3><p>デッキ別、デッキのバージョン別、相手別、先攻・後攻別の勝率がわかります。デュエル中のライフの推移も確認できます。どれも遊んだデュエルから自動で集計されるので、メモは不要です。</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/decks-ja-4555dd.mp4" poster="../assets/screenshots/ja/7.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="デッキ一覧の録画。エースカードのイラスト、属性、フォーマット、バージョンごとの戦績"></video></div>
+          <div class="feature-text"><h3>エースカードとバージョンで管理するデッキ</h3><p>デッキごとにエースカードのイラスト、属性、フォーマットを表示。構築を変えたら新しいバージョンとして保存し、それぞれの戦績を比べられます。デッキリストはクリップボード、ydkeリンク、.ydkファイル、カメラでのスキャンから取り込めます。</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/friends-ja-11d99b.mp4" poster="../assets/screenshots/ja/8.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="フレンド画面の録画。QRコードでフレンドを追加し、共有のデュエル履歴を表示"></video></div>
+          <div class="feature-text"><h3>QRでフレンド追加、履歴は二人で共有</h3><p>Appleでサインインするとオンラインのプロフィールができます。フレンドはQRコードかリンクで追加。どちらか一人がデュエルを記録すれば、二人の履歴に残ります。</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><img src="../assets/screenshots/ja/2.png" alt="土曜ショップ大会のラウンド2/3。30:57のタイマーと卓ごとの組み合わせ" width="1320" height="2868" loading="lazy"></div>
+          <div class="feature-text"><h3>組み合わせとタイマーつきのトーナメント表</h3><p>スイスドロー、リーグ戦、シングルエリミネーションに対応。組み合わせを作り、延長つきのラウンドタイマーを動かし、順位表を更新します。参加者はQRでエントリーし、自分の卓を自分のスマホで確認。ライブアクティビティにも対応しています。</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><img src="../assets/screenshots/ja/1.png" alt="ライフカウンター画面。ハルト5200、ミサキ2300、クイックボタン、増減の履歴、コインとサイコロのボタン" width="1320" height="2868" loading="lazy"></div>
+          <div class="feature-text"><h3>コイントスと3Dサイコロ</h3><p>先攻・後攻はその場で決めましょう。コインと3Dサイコロはデュエル画面のタイマーの隣にあり、ワンタップで使えます。</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">使い方</p>
+        <h2 id="how-title">シャッフルから戦績まで4ステップ</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>1分で準備</h3><p>名前、カラー、カードのアバター、遊ぶフォーマット、最初のデッキを設定。30秒のチュートリアルで操作もわかります。</p></li>
+        <li><h3>デュエル開始</h3><p>アカウント不要のゲスト同士のクイックデュエル、または相手・デッキ・フォーマット・Best of・初期ライフを選んでスタート。再戦はワンタップ。</p></li>
+        <li><h3>デュエルしながら計算</h3><p>ドラッグ、クイックボタン、テンキー。コイントス、3Dサイコロ、タイマー、AIジャッジも同じ画面に。</p></li>
+        <li><h3>戦績をチェック</h3><p>結果は自動で戦績へ。友だちとの対戦なら二人の履歴に保存され、すべてiCloudに同期されます。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guides" class="alt" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">ガイド</p>
+        <h2 id="guides-title">デュエリストと主催者のためのガイド</h2>
+        <p class="muted">ガイドは現在英語のみです。</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="../guides/how-to-keep-track-of-life-points-in-yugioh.html" hreflang="en-US"><h3>ライフポイントの記録方法</h3><p>紙、電卓、アプリの比較と、ライフのもめごとを防ぐコツ。</p><span class="more">読む（英語）</span></a>
+        <a class="card" href="../guides/how-to-track-your-yugioh-deck-win-rate.html" hreflang="en-US"><h3>デッキの勝率の記録方法</h3><p>何を記録するか、何戦必要か、バージョンの比べ方。</p><span class="more">読む（英語）</span></a>
+        <a class="card" href="../guides/how-to-run-a-yugioh-tournament-with-friends.html" hreflang="en-US"><h3>友だちと大会を開く方法</h3><p>形式、ラウンド数、タイマー、同率の決め方。</p><span class="more">読む（英語）</span></a>
+        <a class="card" href="../guides/how-many-rounds-in-a-swiss-tournament.html" hreflang="en-US"><h3>スイスドローは何回戦？</h3><p>参加人数別の回戦数、不戦勝、決勝トーナメント。</p><span class="more">読む（英語）</span></a>
+        <a class="card" href="../guides/who-goes-first-in-yugioh.html" hreflang="en-US"><h3>先攻・後攻の決め方</h3><p>1戦目と2・3戦目でルールブックはどう決めているか。</p><span class="more">読む（英語）</span></a>
+        <a class="card" href="../guides/how-to-check-yugioh-card-rulings.html" hreflang="en-US"><h3>カードの裁定の調べ方</h3><p>公式裁定の場所と、疑問をすばやく解決する方法。</p><span class="more">読む（英語）</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="narrow">
+      <div class="section-head">
+        <p class="eyebrow">よくある質問</p>
+        <h2 id="faq-title">デュエリストからの質問</h2>
+      </div>
+      <div class="faq">
+        <details><summary><h3>iPhoneで使えるカードゲーム用のライフカウンターはありますか？</h3></summary><div class="answer"><p>あります。DuelBudsは実物のカードで遊ぶデュエルのためのライフカウンターです。ライフをドラッグするか、−1000などのクイックボタンをタップするだけ。増減はすべて履歴に残り、取り消しとやり直しもできます。iPhone向けにまもなくApp Storeで公開予定です。 <a href="../guides/how-to-keep-track-of-life-points-in-yugioh.html" hreflang="en-US">詳しく見る（英語）</a></p></div></details>
+        <details><summary><h3>スイスドローの大会で組み合わせを作れますか？</h3></summary><div class="answer"><p>作れます。スイスドロー、リーグ戦、トーナメント（シングルエリミネーション）から選ぶと、組み合わせ、延長つきラウンドタイマー、順位表をアプリが管理します。参加者はQRコードでエントリーし、自分の卓をスマホで確認できます。 <a href="../guides/how-many-rounds-in-a-swiss-tournament.html" hreflang="en-US">詳しく見る（英語）</a></p></div></details>
+        <details><summary><h3>AIジャッジはルールの疑問にどう答えますか？</h3></summary><div class="answer"><p>テーブルで聞くのと同じように質問を入力します。AIジャッジは選んだフォーマットの公式裁定を調べ、結論と出典へのリンクを表示します。大会では最終判断は大会のジャッジが行います。 <a href="../guides/how-to-check-yugioh-card-rulings.html" hreflang="en-US">詳しく見る（英語）</a></p></div></details>
+        <details><summary><h3>デッキごとの勝率はどうやって記録しますか？</h3></summary><div class="answer"><p>デュエルの設定で自分のデッキと相手を選ぶだけで、結果が自動で戦績に入ります。デッキ別、バージョン別、対戦相手別の勝率を確認できます。 <a href="../guides/how-to-track-your-yugioh-deck-win-rate.html" hreflang="en-US">詳しく見る（英語）</a></p></div></details>
+        <details><summary><h3>先攻・後攻を決めるコイントスやサイコロはありますか？</h3></summary><div class="answer"><p>あります。デュエル画面からコイントスと3Dサイコロをワンタップで使えます。タイマーもすぐ隣にあります。 <a href="../guides/who-goes-first-in-yugioh.html" hreflang="en-US">詳しく見る（英語）</a></p></div></details>
+        <details><summary><h3>DuelBudsは無料ですか？</h3></summary><div class="answer"><p>履歴つきのライフカウンター、大会への参加、基本の戦績、カードの裁定はずっと無料です。無料プランにはAIジャッジへの質問3回、デッキ5個まで、主催大会2回も含まれます。DuelBuds Pro（3日間の無料トライアルつき年額プラン、または週額プラン）ではAIジャッジへの質問が増え、デッキと主催大会が無制限になり、詳しい戦績も使えます。条件は<a href="../terms.html#subscriptions" hreflang="en-US">利用規約</a>をご覧ください。 <a href="../guides/how-to-run-a-yugioh-tournament-with-friends.html" hreflang="en-US">詳しく見る（英語）</a></p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta band-dark" aria-labelledby="final-title">
+    <div class="narrow">
+      <img class="icon" src="../assets/icon.png" alt="DuelBudsのアプリアイコン" width="96" height="96" loading="lazy">
+      <h2 id="final-title">次のデュエルは、もっといいカウンターで</h2>
+      <p class="muted">計算も、裁定も、戦績も、大会も。テーブルに必要なものをひとつのアプリに。</p>
+      <div class="cta-row">
+        <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>まもなく公開</small><b>App Store</b></span></span>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/icon.png" alt="DuelBudsのアプリアイコン" width="34" height="34" loading="lazy">DuelBuds</a>
+        <p style="margin-top:.8rem">実物のカードで遊ぶデュエルのためのライフカウンター、AIジャッジ、戦績、大会運営。</p>
+      </div>
+      <div>
+        <h2>リンク</h2>
+        <ul>
+          <li><a href="#guides">ガイド</a></li>
+          <li><a href="../support.html" hreflang="en-US">サポート（英語）</a></li>
+          <li><a href="../privacy.html" hreflang="en-US">プライバシーポリシー（英語）</a></li>
+          <li><a href="../terms.html" hreflang="en-US">利用規約（英語）</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>言語</h2>
+        <ul class="langs">
+          <li><a href="../index.html" hreflang="en-US" lang="en-US">English</a></li>
+          <li><a href="../es-ES/index.html" hreflang="es-ES" lang="es-ES">Español</a></li>
+          <li><a href="index.html" hreflang="ja" lang="ja" aria-current="page">日本語</a></li>
+          <li><a href="../zh-Hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+          <li><a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+          <li><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="../de-DE/index.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li>
+          <li><a href="../pt-BR/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../it/index.html" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="../fr-FR/index.html" hreflang="fr-FR" lang="fr-FR">Français</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal-line">© 2026 AlbosApps. DuelBudsはデュエリストが作った非公式アプリで、カードゲームの発売元とは一切関係ありません。Apple、Appleロゴ、iPhone、App Storeは Apple Inc. の商標です。</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.feature-media video').forEach(function (v) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; return; }
+  v.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
+});
+</script>
+</body>
+</html>

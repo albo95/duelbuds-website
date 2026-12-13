@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuelBuds — How to Track Your Deck's Win Rate</title>
+<meta name="description" content="Log every match with deck, version and opponent, then divide wins by matches. How to track a TCG deck's win rate and read it without fooling yourself.">
+<link rel="canonical" href="https://duelbuds.app/guides/how-to-track-your-yugioh-deck-win-rate.html">
+<meta name="apple-itunes-app" content="app-id=6830240584">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="DuelBuds">
+<meta property="og:title" content="How to Track Your Deck's Win Rate">
+<meta property="og:description" content="What to log, how many games you need and how to compare versions.">
+<meta property="og:url" content="https://duelbuds.app/guides/how-to-track-your-yugioh-deck-win-rate.html">
+<meta property="og:image" content="https://duelbuds.app/assets/screenshots/en-US/1.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Track Your Deck's Win Rate">
+<meta name="twitter:description" content="What to log, how many games you need and how to compare versions.">
+<meta name="twitter:image" content="https://duelbuds.app/assets/screenshots/en-US/1.png">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "How to track your deck's win rate",
+      "description": "Log every match with deck, version and opponent, then divide wins by matches. How to track a TCG deck's win rate and read it without fooling yourself.",
+      "image": "../assets/screenshots/en-US/6.png",
+      "inLanguage": "en-US",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {"@type": "Organization", "name": "AlbosApps"},
+      "publisher": {"@type": "Organization", "name": "AlbosApps"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "DuelBuds", "item": "../index.html"},
+        {"@type": "ListItem", "position": 2, "name": "Guides", "item": "../index.html#guides"},
+        {"@type": "ListItem", "position": 3, "name": "How to track your deck's win rate"}
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "name": "How to track your deck's win rate with DuelBuds",
+      "step": [
+        {"@type": "HowToStep", "position": 1, "text": "Create the deck in the Decks tab with its signature card, and import the list from the clipboard, a ydke link, a .ydk file or a camera scan."},
+        {"@type": "HowToStep", "position": 2, "text": "When you change the list, save it as a new version instead of editing the old one."},
+        {"@type": "HowToStep", "position": 3, "text": "Select the deck and your opponent when you set up each duel, then play as usual."},
+        {"@type": "HowToStep", "position": 4, "text": "Open the deck page to see the win rate for all versions and for each version, and your record against each opponent."}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {"@type": "Question", "name": "Should I count games or matches?", "acceptedAnswer": {"@type": "Answer", "text": "Count matches to judge the deck, since tournaments are decided by matches. Look at games too: a deck that wins game 1 often but loses games 2 and 3 usually needs a better side deck, not a new main deck."}},
+        {"@type": "Question", "name": "Do casual games against friends count?", "acceptedAnswer": {"@type": "Answer", "text": "Keep them, but read them apart from events. Friends often play unfinished or off-meta decks, which can make a list look stronger than it is against the decks you will meet at a locals."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../index.html"><img src="../assets/icon.png" width="34" height="34" alt="DuelBuds app icon">DuelBuds</a>
+    <nav class="nav" aria-label="Main"><a href="../index.html#features">Features</a><a href="../index.html#guides">Guides</a><a href="../index.html#faq">FAQ</a></nav>
+  </div>
+</header>
+<main id="main" class="article">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="../index.html">DuelBuds</a></li><li><a href="../index.html#guides">Guides</a></li><li aria-current="page">Deck win rate</li></ol></nav>
+    <h1>How to track your deck's win rate</h1>
+    <p class="answer">Log every match you play with the deck, the deck version, your opponent and the result, then divide wins by total matches: 16 wins in 24 matches is a 67% win rate. Keep a separate count for each version of the list, and don't trust a percentage until it rests on at least 20 or so matches.</p>
+
+    <h2>What to write down after every match</h2>
+    <p>A useful log is short enough that you actually fill it in. These fields cover almost every question you will want to ask later:</p>
+    <ul>
+      <li><strong>Date and event:</strong> locals, casual night, testing with friends.</li>
+      <li><strong>Your deck and its version:</strong> "Blue-Eyes v3, side vs Snake-Eye".</li>
+      <li><strong>Opponent and their deck.</strong></li>
+      <li><strong>Result in games:</strong> 2–1, 0–2. You can derive the match result from it.</li>
+      <li><strong>Format:</strong> Advanced, GOAT, Edison. Mixing formats in one number makes it meaningless.</li>
+    </ul>
+    <p>A spreadsheet with one row per match works. The usual failure is not the tool, it's the habit: after a bad loss, nobody wants to type it in, and the numbers drift upward.</p>
+
+    <h2>How to calculate the win rate</h2>
+    <p>Match win rate = matches won ÷ matches played. Game win rate = games won ÷ games played. With 16 match wins and 8 losses you get 16 ÷ 24 = 0.67, so 67%. Draws are usually left out of the count or treated as half a win; pick one rule and stick to it.</p>
+
+    <h2>Compare deck versions, not just decks</h2>
+    <p>Your deck changes every few weeks. If you keep one running total, a great old list hides a weak new one. Start a new version whenever you change more than a card or two, and compare them side by side:</p>
+    <table>
+      <thead><tr><th scope="col">Version</th><th scope="col">Record</th><th scope="col">Win rate</th></tr></thead>
+      <tbody>
+        <tr><td>v1 Launch</td><td>6–5</td><td>55%</td></tr>
+        <tr><td>v2 +3 Ash Blossom</td><td>5–2</td><td>71%</td></tr>
+        <tr><td>v3 Side vs Snake-Eye</td><td>5–1</td><td>83%</td></tr>
+      </tbody>
+    </table>
+    <p>The trend looks good, but v3 has six matches. That is a direction, not proof.</p>
+
+    <h2>How many matches before the number means something</h2>
+    <p>Small samples swing hard. Over 10 matches, one result moves the percentage by 10 points. Around 20 matches it starts to settle; at 40 or more you can compare two versions with some confidence. Until then, read the record (5–1) rather than the percentage (83%).</p>
+
+    <h2>Look at your record against each opponent</h2>
+    <p>A 60% overall rate can hide a 1–5 record against the one player who always brings the deck you can't beat. Splitting results by opponent shows which matchups to side for, and who your "nemesis" really is.</p>
+
+    <div class="inline-cta">
+      <p>Skip the spreadsheet. DuelBuds fills in your stats by deck, version and opponent after every duel.</p>
+      <span class="store-btn soon" aria-label="Coming soon on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Coming soon on the</small>App Store</span></span>
+    </div>
+
+    <h2>How to do it with DuelBuds</h2>
+    <ol>
+      <li>Create the deck in the <strong>Decks</strong> tab with its signature card, and import the list from the clipboard, a ydke link, a .ydk file or a camera scan.</li>
+      <li>When you change the list, save it as a new version instead of editing the old one.</li>
+      <li>Select the deck and your opponent when you set up each duel, then play as usual.</li>
+      <li>Open the deck page to see the win rate for all versions and for each version, and your record against each opponent.</li>
+    </ol>
+    <figure class="shot">
+      <img src="../assets/screenshots/en-US/6.png" width="1320" height="2868" loading="lazy" alt="DuelBuds Blue-Eyes deck page with a 67% win rate, 16 wins and 8 losses, and the record of versions v1, v2 and v3">
+      <figcaption>One deck, three versions: the newest list is winning more, and the app shows by how much.</figcaption>
+    </figure>
+    <p>If you duel with friends added by QR, a duel logged by either of you is saved in both histories, so nobody has to enter it twice. Basic stats are free; advanced stats are part of DuelBuds Pro.</p>
+    <span class="store-btn soon" aria-label="Coming soon on the App Store"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8 1.6 0 2 .8 3.4.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.7-1-2.7-4.1zM13.9 5c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg><span><small>Coming soon on the</small>App Store</span></span>
+
+    <h2>FAQ</h2>
+    <h3>Should I count games or matches?</h3>
+    <p>Count matches to judge the deck, since tournaments are decided by matches. Look at games too: a deck that wins game 1 often but loses games 2 and 3 usually needs a better side deck, not a new main deck.</p>
+    <h3>Do casual games against friends count?</h3>
+    <p>Keep them, but read them apart from events. Friends often play unfinished or off-meta decks, which can make a list look stronger than it is against the decks you will meet at a locals.</p>
+
+    <h2>More guides</h2>
+    <ul>
+      <li><a href="how-to-keep-track-of-life-points-in-yugioh.html">How to keep track of Life Points in Yu-Gi-Oh!</a></li>
+      <li><a href="how-to-run-a-swiss-tournament.html">How to run a Swiss tournament</a></li>
+      <li><a href="how-many-rounds-in-a-swiss-tournament.html">How many rounds in a Swiss tournament?</a></li>
+      <li><a href="how-do-chains-work-in-yugioh.html">How do chains work in Yu-Gi-Oh!?</a></li>
+      <li><a href="who-goes-first-in-yugioh.html">Who goes first in Yu-Gi-Oh!?</a></li>
+    </ul>
+    <p><a href="../index.html">← Back to DuelBuds home</a></p>
+  </div>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <p><a href="../index.html">DuelBuds</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy Policy</a> · <a href="../terms.html">Terms of Use</a></p>
+    <p>DuelBuds is an unofficial app made by duelists and is not affiliated with or endorsed by any card game publisher. Yu-Gi-Oh! is a trademark of its respective owner.</p>
+    <p>© 2026 AlbosApps</p>
+  </div>
+</footer>
+</body>
+</html>

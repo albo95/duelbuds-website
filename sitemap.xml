@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Relative paths: replace with absolute URLs (https://YOUR-DOMAIN/...) once the domain is set. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://duelbuds.app/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/es-ES/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/ja/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/zh-Hans/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/ko/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/de-DE/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/pt-BR/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/it/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/fr-FR/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/zh-Hant/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/how-to-keep-track-of-life-points-in-yugioh.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/how-to-track-your-yugioh-deck-win-rate.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/how-to-run-a-yugioh-tournament-with-friends.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/how-many-rounds-in-a-swiss-tournament.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/who-goes-first-in-yugioh.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/how-to-check-yugioh-card-rulings.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/how-do-chains-work-in-yugioh.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/guides/how-to-run-a-swiss-tournament.html</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://duelbuds.app/privacy.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/terms.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://duelbuds.app/support.html</loc><lastmod>2026-12-01</lastmod></url>
+</urlset>

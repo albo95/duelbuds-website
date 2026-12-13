@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /app.md
+
+Sitemap: https://duelbuds.app/sitemap.xml

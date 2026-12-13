@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="fr-FR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DuelBuds — Compteur de points et tournois TCG</title>
+<meta name="description" content="Compteur de points pour vos duels avec de vraies cartes : LP en un geste, historique façon feuille de match, arbitre IA sourcé, stats par deck, tournois.">
+<link rel="canonical" href="https://duelbuds.app/fr-FR/">
+<link rel="alternate" hreflang="en-US" href="https://duelbuds.app/">
+<link rel="alternate" hreflang="es-ES" href="https://duelbuds.app/es-ES/">
+<link rel="alternate" hreflang="ja" href="https://duelbuds.app/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://duelbuds.app/zh-Hans/">
+<link rel="alternate" hreflang="ko" href="https://duelbuds.app/ko/">
+<link rel="alternate" hreflang="de-DE" href="https://duelbuds.app/de-DE/">
+<link rel="alternate" hreflang="pt-BR" href="https://duelbuds.app/pt-BR/">
+<link rel="alternate" hreflang="it" href="https://duelbuds.app/it/">
+<link rel="alternate" hreflang="fr-FR" href="https://duelbuds.app/fr-FR/">
+<link rel="alternate" hreflang="zh-Hant" href="https://duelbuds.app/zh-Hant/">
+<link rel="alternate" hreflang="x-default" href="https://duelbuds.app/">
+<meta name="apple-itunes-app" content="app-id=6830240584">
+<meta name="theme-color" content="#0E0B12">
+<link rel="icon" type="image/png" href="../assets/icon.png">
+<link rel="apple-touch-icon" href="../assets/icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DuelBuds">
+<meta property="og:title" content="DuelBuds — Compteur de points et tournois TCG">
+<meta property="og:description" content="Comptez vos Life Points en un tap, demandez à l'arbitre IA les rulings de votre format et gérez vos tournois : appariements, minuteur et classement.">
+<meta property="og:url" content="https://duelbuds.app/fr-FR/">
+<meta property="og:image" content="https://duelbuds.app/assets/screenshots/fr-FR/1.png">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="DuelBuds — Compteur de points et tournois TCG">
+<meta name="twitter:description" content="Comptez vos Life Points en un tap, demandez à l'arbitre IA les rulings de votre format et gérez vos tournois : appariements, minuteur et classement.">
+<meta name="twitter:image" content="https://duelbuds.app/assets/screenshots/fr-FR/1.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "DuelBuds: Compteur de points",
+  "alternateName": "DuelBuds",
+  "operatingSystem": "iOS",
+  "applicationCategory": "UtilitiesApplication",
+  "description": "Le compteur de points pour vos duels avec de vraies cartes : Life Points, arbitre IA qui cite les rulings officiels, statistiques par deck et tournois en ronde suisse, en poule ou en élimination directe.",
+  "url": "https://apps.apple.com/app/id6830240584",
+  "downloadUrl": "https://apps.apple.com/app/id6830240584",
+  "image": "../assets/icon.png",
+  "screenshot": "../assets/screenshots/fr-FR/1.png",
+  "inLanguage": "fr-FR",
+  "author": { "@type": "Organization", "name": "AlbosApps", "email": "albosapps@gmail.com" },
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Existe-t-il un compteur de points pour les duels de cartes sur iPhone ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. DuelBuds est un compteur de points conçu pour les duels avec de vraies cartes. Vous glissez sur vos LP ou touchez des boutons rapides comme −1000, et chaque changement va dans un historique avec annuler et rétablir. L'app arrive bientôt sur l'App Store pour iPhone." } },
+    { "@type": "Question", "name": "Puis-je organiser un tournoi en ronde suisse avec appariements ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Vous choisissez ronde suisse, poule ou élimination directe. L'app fait les appariements, gère le minuteur de ronde avec temps additionnel et le classement. Les joueurs s'inscrivent avec un QR code et voient leur table sur leur propre téléphone." } },
+    { "@type": "Question", "name": "Comment l'arbitre IA répond-il aux questions de règles ?", "acceptedAnswer": { "@type": "Answer", "text": "Vous posez la question comme vous le feriez à la table. L'arbitre IA cherche dans les rulings officiels du format choisi et affiche un verdict avec des liens vers ses sources. En tournoi, le juge de l'événement a le dernier mot." } },
+    { "@type": "Question", "name": "Comment voir le taux de victoire de chaque deck ?", "acceptedAnswer": { "@type": "Answer", "text": "En préparant le duel, vous choisissez votre deck et votre adversaire, et le résultat arrive tout seul dans vos statistiques : taux de victoire par deck, par version et contre chaque adversaire." } },
+    { "@type": "Question", "name": "L'app propose-t-elle pile ou face et un dé pour savoir qui commence ?", "acceptedAnswer": { "@type": "Answer", "text": "Oui. Sur la table de duel, pile ou face et un dé 3D sont à un tap, juste à côté du minuteur." } },
+    { "@type": "Question", "name": "DuelBuds est-il gratuit ?", "acceptedAnswer": { "@type": "Answer", "text": "Le compteur avec son historique, l'inscription aux tournois, les statistiques de base et les rulings des cartes sont toujours gratuits. Le plan gratuit inclut aussi 3 questions à l'arbitre IA, jusqu'à 5 decks et 2 tournois organisés. DuelBuds Pro, en formule annuelle avec 3 jours d'essai gratuit ou en formule hebdomadaire, ajoute plus de questions à l'arbitre IA, des decks et des tournois organisés sans limite, et les statistiques avancées." } }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="../assets/icon.png" alt="Icône de l'app DuelBuds" width="34" height="34">DuelBuds</a>
+    <nav class="site-nav" aria-label="Principale">
+      <a class="opt" href="#features">Fonctions</a>
+      <a class="opt" href="#how">Comment ça marche</a>
+      <a href="#guides">Guides</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero band-dark" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div>
+        <div class="app-id">
+          <img src="../assets/icon.png" alt="Icône de l'app DuelBuds" width="72" height="72">
+          <div><strong>DuelBuds</strong><span>Life Points, duels et tournois</span></div>
+        </div>
+        <h1 id="hero-title">Le <span class="hl">compteur de points</span> qui suit le rythme de votre duel</h1>
+        <p class="lead">Un geste par coup, un historique comme une feuille de match et un arbitre IA qui cite les rulings officiels quand la chaîne se complique. À la fin du duel, le résultat est déjà dans vos statistiques.</p>
+        <div class="cta-row">
+          <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>Bientôt sur l'</small><b>App Store</b></span></span>
+          <span class="pill">iPhone · Gratuit pour commencer</span>
+        </div>
+      </div>
+      <div class="hero-shot">
+        <img src="../assets/screenshots/fr-FR/1.png" alt="Compteur de LP DuelBuds en plein duel, avec les deux joueurs, des boutons rapides de dégâts et l'historique de chaque coup" width="1320" height="2868" fetchpriority="high">
+      </div>
+    </div>
+  </section>
+
+  <section id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <div class="download-card">
+        <div>
+          <p class="eyebrow">Obtenir DuelBuds</p>
+          <h2 id="download-title">Fini les LP notés sur un bout de papier</h2>
+          <p class="muted">DuelBuds est presque prêt pour iPhone. Le compteur avec historique, les rulings des cartes et l'inscription aux tournois sont gratuits dès le premier jour.</p>
+          <div class="cta-row">
+            <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>Bientôt sur l'</small><b>App Store</b></span></span>
+          </div>
+        </div>
+        <ul class="reasons">
+          <li><strong>Les yeux sur le duel, pas sur le calcul.</strong> Maintenez vos LP puis glissez : haut et bas pour les milliers, gauche et droite pour les centaines.</li>
+          <li><strong>Une erreur de doigt ? Aucun souci.</strong> Annulez et rétablissez chaque coup, avec un historique à montrer à l'adversaire.</li>
+          <li><strong>Des rulings sans dispute.</strong> L'arbitre IA tranche chaînes et interactions de votre format et cite ses sources.</li>
+          <li><strong>Trouvez la liste qui gagne.</strong> Taux de victoire par deck, par version et contre chaque adversaire, sans rien noter.</li>
+          <li><strong>Le tournoi de la boutique depuis votre téléphone.</strong> Appariements, minuteur de ronde et classement, inscription par QR code.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="alt" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">En action</p>
+        <h2 id="features-title">Chaque fonction, filmée dans l'app</h2>
+        <p class="muted">Ces clips sont de vrais enregistrements d'écran de DuelBuds sur iPhone, chacun à côté de la fonction qu'il montre. Touchez un clip pour le mettre en pause.</p>
+      </div>
+      <ul class="feature-list">
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/lifecounter-fr-FR-1f87f0.mp4" poster="../assets/screenshots/fr-FR/5.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="Enregistrement de la table de duel : un toucher retire 1000 LP, un glissement ajuste les points et la calculatrice accepte n'importe quel montant"></video></div>
+          <div class="feature-text"><h3>Compteur de points de vie avec calculatrice</h3><p>Un toucher retire 1000 LP. Pour une valeur précise, faites glisser le doigt sur vos points ou ouvrez le clavier : tapez 15 et il devient 1500. Le nombre descend comme sur un duel disk, avec retour haptique et son.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/duellog-fr-FR-058956.mp4" poster="../assets/screenshots/fr-FR/1.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="Enregistrement de l'historique du duel : chaque changement de LP dans l'ordre, avec annuler et rétablir"></video></div>
+          <div class="feature-text"><h3>Un historique comme une feuille de match</h3><p>Chaque changement de LP est noté dans l'ordre. Une fausse manip ? Annulez-la, ou rétablissez-la si vous aviez raison finalement. L'historique s'ouvre en plein duel pour le montrer à l'adversaire, et il reste enregistré avec le match.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/aijudge-fr-FR-07f020.mp4" poster="../assets/screenshots/fr-FR/3.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="Enregistrement de l'arbitre IA : une question avec une carte citée par une barre oblique, puis le verdict et ses sources"></video></div>
+          <div class="feature-text"><h3>Arbitre IA qui cite ses sources</h3><p>Posez la question comme à table et citez les cartes en tapant « / ». L'arbitre répond d'après les rulings officiels du format choisi, avec un verdict et les sources utilisées. Vos anciennes conversations restent accessibles. L'offre gratuite comprend 3 questions.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/stats-fr-FR-73c787.mp4" poster="../assets/screenshots/fr-FR/4.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="Enregistrement des statistiques : taux de victoire par deck, par version, par adversaire et en commençant premier ou second"></video></div>
+          <div class="feature-text"><h3>Des statistiques qui se remplissent seules</h3><p>Taux de victoire par deck, par version du deck, contre chaque adversaire et selon que vous commencez ou jouez second. Vous voyez aussi l'évolution des LP pendant le duel. Tout vient des duels joués, sans rien noter.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/decks-fr-FR-952021.mp4" poster="../assets/screenshots/fr-FR/6.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="Enregistrement de la galerie de decks : illustration de la carte emblème, attribut, format et versions avec leurs statistiques"></video></div>
+          <div class="feature-text"><h3>Decks avec carte emblème et versions</h3><p>Chaque deck affiche l'illustration de sa carte emblème, son attribut et son format. Quand la liste change, enregistrez une nouvelle version et comparez le bilan de chacune. Les decklists s'importent depuis le presse-papiers, un lien ydke, un fichier .ydk ou un scan à l'appareil photo.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><video src="../assets/video/features/friends-fr-FR-cb5f6c.mp4" poster="../assets/screenshots/fr-FR/7.png" width="1320" height="2868" autoplay muted loop playsinline preload="metadata" aria-label="Enregistrement de l'écran Amis : ajout d'un ami par QR code et historique de duels partagé"></video></div>
+          <div class="feature-text"><h3>Amis par QR, un historique partagé</h3><p>Connectez-vous avec Apple pour avoir un profil en ligne, puis ajoutez vos amis avec un QR code ou un lien. Quand l'un de vous enregistre un duel, il apparaît dans l'historique des deux.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><img src="../assets/screenshots/fr-FR/2.png" alt="Locals du samedi, ronde 2 sur 3, minuteur à 30:57 et appariements par table" width="1320" height="2868" loading="lazy"></div>
+          <div class="feature-text"><h3>Gestion de tournoi : appariements et minuteur</h3><p>Ronde suisse, poule ou élimination directe. DuelBuds fait les appariements, lance le minuteur de ronde avec temps additionnel et tient le classement. Les joueurs s'inscrivent avec un QR code et voient leur table sur leur propre téléphone, avec les Activités en direct.</p></div>
+        </li>
+        <li class="feature">
+          <div class="feature-media"><img src="../assets/screenshots/fr-FR/8.png" alt="Aperçu des fonctions : compteur de PV, arbitre IA, tournois, stats de duel, pièce et dé 3D, chrono de match, scan de decklists, synchro iCloud" width="1320" height="2868" loading="lazy"></div>
+          <div class="feature-text"><h3>Pile ou face et dé 3D</h3><p>Décidez qui commence sans fouiller vos poches. La pièce et le dé 3D sont à un toucher sur l'écran de duel, juste à côté du chrono de match.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Comment ça marche</p>
+        <h2 id="how-title">Du mélange aux statistiques en quatre étapes</h2>
+      </div>
+      <ol class="steps">
+        <li><h3>Prêt en une minute</h3><p>Choisissez nom, couleur, une carte en avatar, vos formats et votre premier deck. Un tutoriel de 30 secondes montre les gestes.</p></li>
+        <li><h3>Lancez le duel</h3><p>Duel rapide entre invités sans compte, ou choisissez adversaire, decks, format, Best of et LP de départ. La revanche est à un tap.</p></li>
+        <li><h3>Jouez et comptez</h3><p>Glissez, touchez les boutons rapides ou tapez au clavier. Pièce, dé 3D, minuteur et arbitre IA sur le même écran.</p></li>
+        <li><h3>Consultez vos stats</h3><p>Le résultat arrive dans vos statistiques. Un duel contre un ami ? Il est enregistré chez vous deux, et tout est sauvegardé sur iCloud.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="guides" class="alt" aria-labelledby="guides-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Guides</p>
+        <h2 id="guides-title">Guides pour duellistes et organisateurs</h2>
+        <p class="muted">Pour l'instant, les guides sont en anglais.</p>
+      </div>
+      <div class="cards">
+        <a class="card" href="../guides/how-to-keep-track-of-life-points-in-yugioh.html" hreflang="en-US"><h3>Comment compter les Life Points</h3><p>Papier, calculatrice ou app, et comment éviter les litiges de LP.</p><span class="more">Lire (en anglais)</span></a>
+        <a class="card" href="../guides/how-to-track-your-yugioh-deck-win-rate.html" hreflang="en-US"><h3>Suivre le taux de victoire de votre deck</h3><p>Quoi noter, combien de duels il faut, comment comparer les versions.</p><span class="more">Lire (en anglais)</span></a>
+        <a class="card" href="../guides/how-to-run-a-yugioh-tournament-with-friends.html" hreflang="en-US"><h3>Organiser un tournoi entre amis</h3><p>Format, rondes, minuteur et départages.</p><span class="more">Lire (en anglais)</span></a>
+        <a class="card" href="../guides/how-many-rounds-in-a-swiss-tournament.html" hreflang="en-US"><h3>Combien de rondes en ronde suisse ?</h3><p>Le tableau selon le nombre de joueurs, byes et top cut.</p><span class="more">Lire (en anglais)</span></a>
+        <a class="card" href="../guides/who-goes-first-in-yugioh.html" hreflang="en-US"><h3>Qui commence le duel ?</h3><p>Ce que dit le livret de règles pour le premier duel et les suivants.</p><span class="more">Lire (en anglais)</span></a>
+        <a class="card" href="../guides/how-to-check-yugioh-card-rulings.html" hreflang="en-US"><h3>Vérifier les rulings d'une carte</h3><p>Où trouver les rulings officiels et comment trancher vite.</p><span class="more">Lire (en anglais)</span></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="narrow">
+      <div class="section-head">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">Les questions des duellistes</h2>
+      </div>
+      <div class="faq">
+        <details><summary><h3>Existe-t-il un compteur de points pour les duels de cartes sur iPhone ?</h3></summary><div class="answer"><p>Oui. DuelBuds est un compteur de points conçu pour les duels avec de vraies cartes. Vous glissez sur vos LP ou touchez des boutons rapides comme −1000, et chaque changement va dans un historique avec annuler et rétablir. L'app arrive bientôt sur l'App Store pour iPhone. <a href="../guides/how-to-keep-track-of-life-points-in-yugioh.html" hreflang="en-US">En savoir plus (en anglais)</a></p></div></details>
+        <details><summary><h3>Puis-je organiser un tournoi en ronde suisse avec appariements ?</h3></summary><div class="answer"><p>Oui. Vous choisissez ronde suisse, poule ou élimination directe. L'app fait les appariements, gère le minuteur de ronde avec temps additionnel et le classement. Les joueurs s'inscrivent avec un QR code et voient leur table sur leur propre téléphone. <a href="../guides/how-many-rounds-in-a-swiss-tournament.html" hreflang="en-US">En savoir plus (en anglais)</a></p></div></details>
+        <details><summary><h3>Comment l'arbitre IA répond-il aux questions de règles ?</h3></summary><div class="answer"><p>Vous posez la question comme vous le feriez à la table. L'arbitre IA cherche dans les rulings officiels du format choisi et affiche un verdict avec des liens vers ses sources. En tournoi, le juge de l'événement a le dernier mot. <a href="../guides/how-to-check-yugioh-card-rulings.html" hreflang="en-US">En savoir plus (en anglais)</a></p></div></details>
+        <details><summary><h3>Comment voir le taux de victoire de chaque deck ?</h3></summary><div class="answer"><p>En préparant le duel, vous choisissez votre deck et votre adversaire, et le résultat arrive tout seul dans vos statistiques : taux de victoire par deck, par version et contre chaque adversaire. <a href="../guides/how-to-track-your-yugioh-deck-win-rate.html" hreflang="en-US">En savoir plus (en anglais)</a></p></div></details>
+        <details><summary><h3>L'app propose-t-elle pile ou face et un dé pour savoir qui commence ?</h3></summary><div class="answer"><p>Oui. Sur la table de duel, pile ou face et un dé 3D sont à un tap, juste à côté du minuteur. <a href="../guides/who-goes-first-in-yugioh.html" hreflang="en-US">En savoir plus (en anglais)</a></p></div></details>
+        <details><summary><h3>DuelBuds est-il gratuit ?</h3></summary><div class="answer"><p>Le compteur avec son historique, l'inscription aux tournois, les statistiques de base et les rulings des cartes sont toujours gratuits. Le plan gratuit inclut aussi 3 questions à l'arbitre IA, jusqu'à 5 decks et 2 tournois organisés. DuelBuds Pro, en formule annuelle avec 3 jours d'essai gratuit ou en formule hebdomadaire, ajoute plus de questions à l'arbitre IA, des decks et des tournois organisés sans limite, et les statistiques avancées. Détails dans les <a href="../terms.html#subscriptions" hreflang="en-US">Conditions d'utilisation</a>. <a href="../guides/how-to-run-a-yugioh-tournament-with-friends.html" hreflang="en-US">En savoir plus (en anglais)</a></p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final-cta band-dark" aria-labelledby="final-title">
+    <div class="narrow">
+      <img class="icon" src="../assets/icon.png" alt="Icône de l'app DuelBuds" width="96" height="96" loading="lazy">
+      <h2 id="final-title">Votre prochain duel mérite un meilleur compteur</h2>
+      <p class="muted">Compter, trancher, analyser, organiser. Une seule app pour toute la table.</p>
+      <div class="cta-row">
+        <span class="store-btn is-soon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.9-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.27z"/></svg><span><small>Bientôt sur l'</small><b>App Store</b></span></span>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <a class="brand" href="index.html"><img src="../assets/icon.png" alt="Icône de l'app DuelBuds" width="34" height="34" loading="lazy">DuelBuds</a>
+        <p style="margin-top:.8rem">Compteur de points, arbitre IA, statistiques et tournois pour vos duels avec de vraies cartes.</p>
+      </div>
+      <div>
+        <h2>Liens</h2>
+        <ul>
+          <li><a href="#guides">Guides</a></li>
+          <li><a href="../support.html" hreflang="en-US">Assistance (EN)</a></li>
+          <li><a href="../privacy.html" hreflang="en-US">Confidentialité (EN)</a></li>
+          <li><a href="../terms.html" hreflang="en-US">Conditions d'utilisation (EN)</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Langue</h2>
+        <ul class="langs">
+          <li><a href="../index.html" hreflang="en-US" lang="en-US">English</a></li>
+          <li><a href="../es-ES/index.html" hreflang="es-ES" lang="es-ES">Español</a></li>
+          <li><a href="../ja/index.html" hreflang="ja" lang="ja">日本語</a></li>
+          <li><a href="../zh-Hans/index.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li>
+          <li><a href="../zh-Hant/index.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li>
+          <li><a href="../ko/index.html" hreflang="ko" lang="ko">한국어</a></li>
+          <li><a href="../de-DE/index.html" hreflang="de-DE" lang="de-DE">Deutsch</a></li>
+          <li><a href="../pt-BR/index.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a></li>
+          <li><a href="../it/index.html" hreflang="it" lang="it">Italiano</a></li>
+          <li><a href="index.html" hreflang="fr-FR" lang="fr-FR" aria-current="page">Français</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal-line">© 2026 AlbosApps. DuelBuds est une app non officielle créée par des duellistes. Elle n'est ni affiliée ni approuvée par un éditeur de jeux de cartes. Apple, le logo Apple, iPhone et App Store sont des marques d'Apple Inc.</p>
+  </div>
+</footer>
+<script>
+document.querySelectorAll('.feature-media video').forEach(function (v) {
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.removeAttribute('autoplay'); v.pause(); v.controls = true; return; }
+  v.addEventListener('click', function () { if (v.paused) { v.play(); } else { v.pause(); } });
+});
+</script>
+</body>
+</html>
