@@ -1,0 +1,2 @@
+# The global gitignore excludes *.mp4: the site's feature videos must be published.
+!assets/video/**/*.mp4
